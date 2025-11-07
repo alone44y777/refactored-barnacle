@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Emoji Bomb — POWER BY DARK-EMPIRE</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="power-banner">POWER BY <span> DARK-EMPIRE</span></header>
+
+  <main class="container">
+    <h1 class="title">DARK-EMPIRE EMOJI BOMB 💣</h1>
+
+    <section class="controls">
+      <label for="inputText">Type text / word:</label>
+      <input id="inputText" placeholder="Write something..." maxlength="120">
+
+      <label for="emojiSelect">Choose emoji:</label>
+      <select id="emojiSelect">
+        <option>💥</option>
+        <option>🔥</option>
+        <option>😂</option>
+        <option>✨</option>
+        <option>💣</option>
+        <option>😈</option>
+        <option>🌐</option>
+      </select>
+
+      <div class="buttons">
+        <button id="explodeBtn">Explode</button>
+        <button id="resetBtn" class="alt">Reset</button>
+      </div>
+
+      <div class="guidelines">
+        <h3>How to use (Guidelines)</h3>
+        <ol>
+          <li>Type a short word or sentence in the input field.</li>
+          <li>Pick an emoji from the selector.</li>
+          <li>Click <strong>Explode</strong> to launch the emoji particles.</li>
+          <li>Use <strong>Reset</strong> to clear the screen.</li>
+          <li>Keep animations short — avoid long text for best performance.</li>
+        </ol>
+        <p class="note">This site is lightweight by design — no unnecessary effects or tracking.</p>
+      </div>
+    </section>
+
+    <section id="stage" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">Made with ⚡ by DARK-EMPIRE</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

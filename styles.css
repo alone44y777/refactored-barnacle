@@ -1,0 +1,48 @@
+:root{
+  --bg:#0b0b0f;
+  --neon:#ff2d2d;
+  --muted:#cfcfd3;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+body{background:linear-gradient(180deg,#020205 0%, #0b0b0f 100%);color:var(--muted);display:flex;flex-direction:column;align-items:center;}
+
+/* POWER banner */
+#power-banner{
+  width:100%;text-align:center;padding:10px 0;background:transparent;color:var(--neon);font-weight:700;letter-spacing:2px;
+  text-shadow:0 0 10px rgba(255,45,45,0.6),0 0 30px rgba(255,45,45,0.15);
+  position:fixed;top:0;left:0;z-index:1000;
+}
+#power-banner span{color:#fff;padding-left:8px}
+
+/* Layout */
+.container{max-width:980px;padding:90px 20px 40px;display:grid;grid-template-columns:1fr 360px;gap:24px;width:100%}
+.title{grid-column:1 / span 2;color:white;font-family:Orbitron, 'Segoe UI', sans-serif;margin:0 0 12px;}
+
+/* Controls */
+.controls{background:rgba(255,255,255,0.03);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.controls label{display:block;font-size:13px;margin-top:8px;color:var(--muted)}
+.controls input, .controls select{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(0,0,0,0.25);color:var(--muted);outline:none}
+.buttons{display:flex;gap:10px;margin-top:12px}
+button{padding:10px 14px;border-radius:10px;border:0;background:var(--neon);color:#111;cursor:pointer;font-weight:700}
+button.alt{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+/* Guidelines box */
+.guidelines{margin-top:14px;background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;font-size:13px}
+.guidelines h3{margin:0 0 8px;color:white}
+.guidelines ol{margin:0;padding-left:18px}
+
+/* Stage */
+#stage{min-height:360px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px;position:relative;overflow:hidden;padding:12px}
+
+/* Emoji particle */
+.particle{position:absolute;font-size:28px;will-change:transform,opacity;pointer-events:none;text-shadow:0 2px 8px rgba(0,0,0,0.6)}
+
+/* Footer */
+.footer{opacity:0.6;margin-top:18px;font-size:13px;text-align:center;width:100%}
+
+/* Responsive */
+@media(max-width:900px){
+  .container{grid-template-columns:1fr; padding-top:120px}
+  .title{grid-column:auto}
+}
